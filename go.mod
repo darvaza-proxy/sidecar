@@ -4,17 +4,17 @@ go 1.24.0
 
 require (
 	darvaza.org/cache/x/simplelru v0.3.0 // indirect
-	darvaza.org/core v0.19.1
+	darvaza.org/core v0.23.4
 	darvaza.org/darvaza/shared v0.7.0
 	darvaza.org/middleware v0.3.2
 	darvaza.org/resolver v0.10.2
-	darvaza.org/slog v0.9.1
-	darvaza.org/slog/handlers/discard v0.7.1
-	darvaza.org/slog/handlers/filter v0.8.1
-	darvaza.org/slog/handlers/zap v0.9.0
-	darvaza.org/x/config v0.6.1
+	darvaza.org/slog v0.11.0
+	darvaza.org/slog/handlers/discard v0.8.0
+	darvaza.org/slog/handlers/filter v0.9.0
+	darvaza.org/slog/handlers/zap v0.10.0
+	darvaza.org/x/config v0.7.3
 	darvaza.org/x/fs v0.6.0 // indirect
-	darvaza.org/x/net v0.7.0
+	darvaza.org/x/net v0.9.0
 	darvaza.org/x/web v0.14.0 // indirect
 	github.com/amery/defaults v0.1.0 // indirect
 )
